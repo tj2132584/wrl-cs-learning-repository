@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: market-system-app
+  profiles:
+    active: dev
