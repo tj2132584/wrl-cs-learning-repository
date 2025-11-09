@@ -1,1 +1,2 @@
 25-11-09.11:40:32.796 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[com.market]' package. Please check your configuration.
+25-11-09.16:39:32.521 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[com.market]' package. Please check your configuration.
